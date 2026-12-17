@@ -340,6 +340,9 @@ em{font-style:italic}
 
 /* ---------- Cards ---------- */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cards--2{grid-template-columns:repeat(2,1fr)}
+.cards--4{grid-template-columns:repeat(4,1fr);gap:18px}
+.cards--4 .card{padding:30px 24px 28px}
 .card{
   position:relative;background:var(--white);border:1px solid var(--line);
   border-radius:var(--r-lg);padding:34px 30px 32px;overflow:hidden;
@@ -638,7 +641,7 @@ em{font-style:italic}
    ========================================================================== */
 @media (max-width:1080px){
   .stats__in{grid-template-columns:repeat(2,1fr)}
-  .cards{grid-template-columns:repeat(2,1fr)}
+  .cards,.cards--4{grid-template-columns:repeat(2,1fr)}
   .flow{grid-template-columns:repeat(3,1fr);gap:34px 0}
   .flow__step:nth-child(3)::before{right:0}
   .ftr__grid{grid-template-columns:1fr 1fr;gap:38px}
@@ -682,7 +685,7 @@ em{font-style:italic}
   .announce__short{display:inline}
   .announce__item{padding-block:5px}
   .brand__txt small{display:none}
-  .cards{grid-template-columns:1fr}
+  .cards,.cards--2,.cards--4{grid-template-columns:1fr}
   .flow{grid-template-columns:1fr;gap:26px}
   .flow__step{padding-right:0}
   .flow__step::before{display:none}
